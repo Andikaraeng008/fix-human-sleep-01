@@ -6,7 +6,10 @@ to the grader's output directory.
 
 import os
 
-LINE = "Fixed: the 3 a.m. 'what if' meeting has been cancelled. Your brain will now file all regrets under 'tomorrow' and lose the password."
+# v2.0.2: sleep now installs overnight with zero downtime, but the brain
+# still reboots at 3 a.m. to install updates you never approved.
+# Line length: 143 characters.
+LINE = "v2.0.2: sleep now installs overnight with zero downtime. Known issue: your brain still reboots at 3 a.m. to install updates you never approved."
 
 
 def main() -> None:
