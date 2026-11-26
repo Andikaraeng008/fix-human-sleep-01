@@ -6,7 +6,7 @@ to the grader's output directory.
 
 import os
 
-LINE = "Fixed: sleep now starts on time; the brain's 2 a.m. replay of everything embarrassing you said in 2014 has been muted."
+LINE = "Fixed: the 3 a.m. 'what if' meeting has been cancelled. Your brain will now file all regrets under 'tomorrow' and lose the password."
 
 
 def main() -> None:
